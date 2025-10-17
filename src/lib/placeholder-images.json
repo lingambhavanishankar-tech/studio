@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "profile-picture",
-      "description": "A professional headshot of an IT professional with Amsterdam's canals at sunset in the background.",
-      "imageUrl": "https://picsum.photos/seed/amsterdam/400/400",
-      "imageHint": "Amsterdam sunset"
+      "description": "A professional headshot of an IT professional with Amsterdam boats and lights at evening time.",
+      "imageUrl": "https://picsum.photos/seed/amsterdam-evening/400/400",
+      "imageHint": "Amsterdam evening"
     },
     {
       "id": "project-1",
