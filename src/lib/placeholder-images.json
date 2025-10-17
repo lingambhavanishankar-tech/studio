@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "profile-picture",
-      "description": "A professional headshot of an IT professional with Amsterdam boats and lights at evening time.",
-      "imageUrl": "https://picsum.photos/seed/amsterdam-evening/400/400",
-      "imageHint": "Amsterdam evening"
+      "description": "A professional IT working place with computers and servers.",
+      "imageUrl": "https://picsum.photos/seed/it-workplace/400/400",
+      "imageHint": "IT workplace"
     },
     {
       "id": "project-1",
