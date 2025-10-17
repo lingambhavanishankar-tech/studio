@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "profile-picture",
-      "description": "A professional IT working place with computers and servers.",
-      "imageUrl": "https://picsum.photos/seed/it-workplace/400/400",
-      "imageHint": "IT workplace"
+      "description": "An artistic image with a chinese painting affect.",
+      "imageUrl": "https://picsum.photos/seed/chinese-painting/400/400",
+      "imageHint": "chinese painting"
     },
     {
       "id": "project-1",

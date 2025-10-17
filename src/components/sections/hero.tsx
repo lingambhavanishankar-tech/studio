@@ -48,8 +48,7 @@ export default function Hero() {
               />
             )}
             <div className="text-center text-muted-foreground space-y-1 pt-2">
-                <div className="text-sm">Roll No: 414680</div>
-                <div className="text-sm">Email: xxxxxxxxx0126@gmail.com</div>
+                <div className="text-sm">ID: 414269</div>
             </div>
           </div>
         </div>
