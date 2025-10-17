@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "profile-picture",
-      "description": "A professional headshot of Shankar.",
-      "imageUrl": "https://picsum.photos/seed/shankar/400/400",
-      "imageHint": "professional headshot"
+      "description": "A professional headshot of an IT professional with Amsterdam's canals at sunset in the background.",
+      "imageUrl": "https://picsum.photos/seed/amsterdam/400/400",
+      "imageHint": "Amsterdam sunset"
     },
     {
       "id": "project-1",
